@@ -24,7 +24,7 @@
 
 </div>
 
-<img src="assets/sec-about.svg" width="100%" alt="01 About"/>
+<img src="assets/sec-about.gif" width="100%" alt="01 About"/>
 
 **Awab Imad — Software Engineer | Backend & Full-Stack Developer**
 
