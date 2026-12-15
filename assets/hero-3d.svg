@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Awab Imad - Software Engineer, Backend and Full-Stack, AI Integration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset=".55" stop-color="#0A192F"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset=".55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".55" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38BDF8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020617" flood-opacity=".8"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#38BDF8" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="390" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="22" fill="url(#grid)"/>
+  <circle cx="905" cy="190" r="270" fill="url(#glow)" filter="url(#soft)"/>
+
+  <g opacity=".7">
+    <circle cx="95" cy="75" r="3" fill="#38BDF8"><animate attributeName="cy" values="75;55;75" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="70" r="3" fill="#818CF8"><animate attributeName="cy" values="70;45;70" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="300" r="2" fill="#22C55E"><animate attributeName="cy" values="300;278;300" dur="4.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="translate(820 76)" filter="url(#shadow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/>
+      <polygon points="95,0 210,58 95,116 -20,58" fill="url(#indigo)" stroke="#C4B5FD" stroke-opacity=".55"/>
+      <polygon points="-20,58 95,116 95,236 -20,178" fill="#3730A3" stroke="#818CF8" stroke-opacity=".45"/>
+      <polygon points="95,116 210,58 210,178 95,236" fill="#312E81" stroke="#818CF8" stroke-opacity=".45"/>
+      <polygon points="35,58 95,88 155,58 95,28" fill="url(#glass)"/>
+      <ellipse cx="95" cy="57" rx="28" ry="14" fill="#0A192F" opacity=".75"/>
+      <circle cx="95" cy="55" r="6" fill="#22C55E">
+        <animate attributeName="opacity" values=".45;1;.45" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g transform="translate(-92 71)">
+      <polygon points="60,0 145,43 60,86 -25,43" fill="url(#cyan)" stroke="#67E8F9" stroke-opacity=".55"/>
+      <polygon points="-25,43 60,86 60,158 -25,115" fill="#0369A1" stroke="#38BDF8" stroke-opacity=".45"/>
+      <polygon points="60,86 145,43 145,115 60,158" fill="#075985" stroke="#38BDF8" stroke-opacity=".45"/>
+      <path d="M18 43l42 21 42-21" fill="none" stroke="#E0F2FE" stroke-opacity=".65" stroke-width="4"/>
+    </g>
+    <g transform="translate(156 130)">
+      <polygon points="48,0 116,34 48,68 -20,34" fill="url(#indigo)" stroke="#C4B5FD" stroke-opacity=".5"/>
+      <polygon points="-20,34 48,68 48,128 -20,94" fill="#3730A3" stroke="#818CF8" stroke-opacity=".4"/>
+      <polygon points="48,68 116,34 116,94 48,128" fill="#312E81" stroke="#818CF8" stroke-opacity=".4"/>
+      <circle cx="48" cy="35" r="8" fill="#22C55E"/>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="68" y="104" fill="#38BDF8" font-size="18" font-weight="700" letter-spacing="4">AWAB IMAD</text>
+    <text x="68" y="174" fill="#F8FAFC" font-size="54" font-weight="800">Software Engineer</text>
+    <text x="68" y="218" fill="#CBD5E1" font-size="26" font-weight="600">Backend &amp; Full-Stack</text>
+    <text x="68" y="255" fill="#818CF8" font-size="26" font-weight="700">AI Integration</text>
+    <rect x="68" y="285" width="472" height="44" rx="22" fill="#0F172A" stroke="#22C55E" stroke-opacity=".7"/>
+    <circle cx="94" cy="307" r="7" fill="#22C55E">
+      <animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="112" y="313" fill="#BBF7D0" font-size="16" font-weight="700" letter-spacing="1">OPEN TO WORK · EGYPT &amp; GULF</text>
+  </g>
+</svg>

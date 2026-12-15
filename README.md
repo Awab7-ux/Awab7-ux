@@ -1,9 +1,12 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Awab Imad - Software Engineer, Backend and Full-Stack Developer" width="100%"/>
+<img src="assets/hero-3d.svg" alt="Awab Imad - Software Engineer, Backend and Full-Stack Developer" width="100%"/>
 
+<img src="assets/avatar-3d.svg" alt="Awab Imad 3D avatar placeholder" width="180"/>
+
+<!-- Legacy typing animation URL retained: https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=800&color=38BDF8&background=00000000&center=true&vCenter=true&width=820&height=50&lines=%3E+Building+scalable+backend+systems;%3E+Python+%7C+Flask+%7C+FastAPI+%7C+REST+APIs;%3E+React+%26+React+Native+with+TypeScript;%3E+AI+%2F+LLM+apps+%E2%80%94+OpenAI+%7C+Groq+%7C+Whisper;%3E+Multi-Tenant+SaaS+%E2%80%A2+JWT+%E2%80%A2+RBAC;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD -->
 <a href="https://github.com/Awab7-ux">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=800&color=38BDF8&background=00000000&center=true&vCenter=true&width=820&height=50&lines=%3E+Building+scalable+backend+systems;%3E+Python+%7C+Flask+%7C+FastAPI+%7C+REST+APIs;%3E+React+%26+React+Native+with+TypeScript;%3E+AI+%2F+LLM+apps+%E2%80%94+OpenAI+%7C+Groq+%7C+Whisper;%3E+Multi-Tenant+SaaS+%E2%80%A2+JWT+%E2%80%A2+RBAC;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=800&color=38BDF8&background=00000000&center=true&vCenter=true&width=820&height=50&lines=%3E+Building+secure+multi-tenant+backends;%3E+Python+%7C+Flask+%7C+FastAPI+%7C+REST+APIs;%3E+React+%26+React+Native+with+TypeScript;%3E+AI+%2F+LLM+apps+%E2%80%94+OpenAI+%7C+Groq+%7C+Whisper;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -21,35 +24,39 @@
 
 </div>
 
-<img src="assets/sec-about.svg" width="100%" alt="About Me"/>
+<img src="assets/sec-about.svg" width="100%" alt="01 About"/>
 
-Computing graduate (B.Sc., 2025) and aspiring Software Engineer specializing in **backend and full-stack development**. I built **three end-to-end projects** with Python/Flask, React, REST APIs, PostgreSQL, JWT authentication and AI/LLM integration, including a **bilingual telemedicine platform with 56 registered users**.
+**Awab Imad — Software Engineer | Backend & Full-Stack Developer**
+
+> Most products never get past the demo; they break under real users and real data. I build the ones that ship: secure, multi-tenant backends with AI built in.
+
+I am a Computing graduate from Future University, Khartoum, Sudan, with experience building production-minded APIs, full-stack applications, and AI-enabled workflows. My work combines **Python, Flask/FastAPI, PostgreSQL, React, React Native, JWT/RBAC, Docker, Kubernetes, and CI/CD**.
 
 <div align="center">
 
 | 🧠 Backend & APIs | 🤖 AI Integration | 🎨 Full-Stack | ☁️ Cloud & DevOps |
 |:---:|:---:|:---:|:---:|
-| REST APIs, Multi-tenant SaaS, JWT, RBAC | LLMs, Whisper, Embeddings, Semantic Search | React, React Native, Bilingual RTL UIs | Docker, Kubernetes, CI/CD |
+| REST APIs, multi-tenant SaaS, JWT, RBAC | LLMs, Whisper, embeddings, semantic search | React, React Native, bilingual RTL UIs | Docker, Kubernetes, CI/CD |
 
 </div>
 
-**Currently focused on:** AI engineering · distributed application architecture · Cloud & DevOps.
-
-🎯 Open to **Software Engineer · Backend Developer · Full-Stack Developer · AI Engineer** roles, especially at startups in Egypt and the Gulf region.
+**Open to:** Software Engineer · Backend · Full-Stack · AI Engineer roles
+**Target:** Egypt & Gulf startups
+**Languages:** Arabic · English
 
 <div align="center">
 
 <img src="assets/terminal.svg" width="100%" alt="Animated terminal"/>
 
-<img src="assets/metrics.svg" width="100%" alt="Key metrics"/>
+<img src="assets/metrics.svg" width="100%" alt="Key engineering metrics"/>
 
 </div>
 
-<img src="assets/sec-journey.svg" width="100%" alt="Journey"/>
+<img src="assets/sec-journey.svg" width="100%" alt="02 Journey"/>
 
 <img src="assets/timeline.svg" width="100%" alt="Career timeline"/>
 
-<img src="assets/sec-projects.svg" width="100%" alt="Featured Projects"/>
+<img src="assets/sec-projects.svg" width="100%" alt="03 Featured Projects"/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -68,16 +75,21 @@ Computing graduate (B.Sc., 2025) and aspiring Software Engineer specializing in 
 
 </div>
 
-A bilingual (Arabic / English) healthcare platform connecting patients and doctors through remote consultations, appointment booking, medical records and AI-assisted preliminary symptom assessment.
+A bilingual Arabic / English telemedicine platform for patients and doctors, built with a **Flask REST API, React 19, PostgreSQL, React Native/TypeScript**, and AI-assisted symptom assessment.
 
-<img src="assets/arch-sahatak.svg" width="100%" alt="Architecture diagram"/>
+**Status:** implemented web and API; mobile app in internal testing / pre-release.
+**Links:** Live demo — <!-- TODO: add live demo URL --> unlinked · [Web code](https://github.com/Awab7-ux/Sahatak-Telemedicine-App2) · Mobile code — <!-- TODO: add mobile repository URL --> unlinked
+
+<img src="assets/arch-sahatak.svg" width="100%" alt="Sahatak architecture diagram"/>
 
 **Highlights**
 
-- 👥 Patient and doctor dashboards with authentication and role-based access control (**56 registered users**).
-- 💬 Real-time chat (file sharing, typing indicators, read receipts) and Jitsi Meet video consultations.
-- 📅 Appointment booking with email notifications, medical reports, vital-signs tracking and clinic/pharmacy maps; confirmation in about **1–3 s on web** and about **1 s on mobile**.
-- 🎙️ Bilingual OpenAI symptom-assessment assistant with Whisper voice input (**50+ queries processed**) and a React Native / TypeScript app on the same APIs (internal testing, pre-release).
+- **27 REST endpoints**, **13 database models**, and **16 JWT-protected endpoints**.
+- **56 registered users** across patient and doctor workflows.
+- Real-time chat with file sharing, typing indicators and read receipts; Jitsi Meet video consultations.
+- Appointments with email notifications, medical reports, vital-sign tracking, and clinic/pharmacy maps.
+- Bilingual OpenAI symptom assistant plus Whisper voice input with **50+ queries processed**.
+- Booking confirmation in approximately **1–3 s on web** and **~1 s on mobile**.
 
 ```mermaid
 flowchart LR
@@ -110,14 +122,18 @@ flowchart LR
 
 </div>
 
-<img src="assets/arch-lexera.svg" width="100%" alt="Architecture diagram"/>
+**Status:** implemented and deployed.
+Lexera is an AI contract-intelligence SaaS for organization-scoped contract review, risk analysis, transcription, and renewal workflows.
+
+<img src="assets/arch-lexera.svg" width="100%" alt="Lexera architecture diagram"/>
 
 **Highlights**
 
-- 🏢 Multi-tenant Flask backend with **organization-scoped data isolation**, JWT authentication and **three roles** (admin, manager, viewer), covered by automated tests for auth and tenant isolation.
-- ⚙️ Celery/Redis background processing for **three workflows**: LLM risk analysis, speech-to-text transcription and renewal alerts.
-- 🔎 Semantic search with PostgreSQL/pgvector, Groq-hosted LLMs and local sentence-transformer embeddings.
-- 🚀 REST APIs and a React/TypeScript front end deployed across four services: Railway, Neon, Upstash and Vercel.
+- Multi-tenant Flask backend with organization-scoped isolation, JWT authentication, and three roles: admin, manager, and viewer.
+- Automated tests cover authentication and tenant-isolation boundaries.
+- Celery/Redis workflows for LLM risk analysis, speech-to-text, and renewal alerts.
+- PostgreSQL/pgvector semantic search, Groq LLMs, and local sentence-transformer embeddings.
+- React/TypeScript frontend deployed on Vercel; services hosted on Railway, Neon, and Upstash.
 
 <div align="center">
 
@@ -129,7 +145,7 @@ flowchart LR
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/project-cloudops.svg" width="100%" alt="CloudOps"/>
+<img src="assets/project-cloudops.svg" width="100%" alt="CloudOps Platform"/>
 
 <div align="center">
 
@@ -144,15 +160,19 @@ flowchart LR
 
 </div>
 
-A cloud engineering platform that simplifies application deployment, automates testing through CI/CD, and manages containerized applications with Docker and Kubernetes.
+**Status:** implemented locally; Kubernetes manifests prepared, but cluster deployment is not yet completed.
+A FastAPI cloud-operations platform for deployment automation, testing, and containerized application management.
 
-<img src="assets/arch-cloudops.svg" width="100%" alt="Architecture diagram"/>
+<img src="assets/arch-cloudops.svg" width="100%" alt="CloudOps architecture diagram"/>
 
-- ✅ FastAPI backend (**4 API endpoints**, **5 automated tests**) and React/TypeScript/Vite frontend served via Nginx.
-- ✅ Docker and Docker Compose, plus **1 GitHub Actions CI workflow** for backend and frontend testing.
-- 🛠️ Kubernetes manifests prepared (1 planned backend replica, 1 GiB PV/PVC for SQLite on kind).
+- **24 API endpoints** and **4 database tables**.
+- JWT authentication with admin and viewer roles.
+- **522 automated tests**: 381 backend tests at **97% coverage** and 141 frontend tests at **82.79% statement coverage**.
+- **2 Docker Compose services** and **18 Kubernetes resource declarations**.
+- **3-job GitHub Actions CI workflow** for backend, frontend, and integration checks.
+- React/TypeScript/Vite frontend served by Nginx.
 
-<sub>Status: Kubernetes deployment not yet completed; uses SQLite and has no authentication yet. Roadmap: Terraform, Prometheus and Grafana.</sub>
+<sub>Roadmap: complete cluster deployment, add Terraform, Prometheus, and Grafana. No live Kubernetes cluster is claimed.</sub>
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,vite,docker,nginx,kubernetes,githubactions,sqlite&theme=dark" width="100%" alt="CloudOps stack"/>
 
@@ -166,15 +186,14 @@ A cloud engineering platform that simplifies application deployment, automates t
 
 </div>
 
-A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built to manage organizations, teams, projects and collaborative workflows.
+**Status:** backend foundation implemented; some modules and UI features remain planned or prototyped.
+A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, designed for organizations, teams, projects, and collaborative workflows.
 
-<img src="assets/arch-pms.svg" width="100%" alt="Architecture diagram"/>
-
-<sub>The backend foundation is implemented; some product modules and UI features remain planned or prototyped.</sub>
+<img src="assets/arch-pms.svg" width="100%" alt="PMS architecture diagram"/>
 
 <img src="https://skillicons.dev/icons?i=python,flask,postgres,redis,docker,nginx,bootstrap&theme=dark" width="100%" alt="PMS stack"/>
 
-<img src="assets/sec-other.svg" width="100%" alt="Other Projects"/>
+<img src="assets/sec-other.svg" width="100%" alt="04 Other Projects"/>
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -186,15 +205,15 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 | [Backend Development Capstone](https://github.com/Awab7-ux/Back-end-Development-Capstone) | Concert website backend | Django |
 | [Medical Appointment](https://github.com/Awab7-ux/med_appt) | Doctor appointment booking frontend | JavaScript, HTML, CSS |
 
-<img src="assets/sec-stack.svg" width="100%" alt="Tech Stack"/>
+<img src="assets/sec-stack.svg" width="100%" alt="05 Tech Stack"/>
 
 <div align="center">
 
-<img src="assets/orbit.svg" width="75%" alt="Technologies orbiting"/>
+<img src="assets/tech-stack-3d.svg" width="100%" alt="Isometric technology stack"/>
 
 </div>
 
-<img src="assets/skills.svg" width="100%" alt="Technologies"/>
+<img src="assets/skills.svg" width="100%" alt="Technology summary"/>
 
 <div align="center">
 
@@ -202,7 +221,7 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 <br/>
 <img src="https://skillicons.dev/icons?i=flask,fastapi,react,vite,tailwind,bootstrap&theme=dark" alt="Frameworks"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,kubernetes,nginx&theme=dark" alt="Data and infra"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,kubernetes,nginx&theme=dark" alt="Data and infrastructure"/>
 <br/>
 <img src="https://skillicons.dev/icons?i=githubactions,git,github,linux,vscode,vercel,gcp&theme=dark" alt="DevOps and tools"/>
 
@@ -218,27 +237,30 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 | **DevOps & Tools** | Docker · Kubernetes · Nginx · Git · GitHub · CI/CD · Railway · Vercel · Neon · Upstash |
 | **Testing** | pytest · Automated Backend Testing · API Integration · System Design |
 
-<img src="assets/sec-principles.svg" width="100%" alt="Engineering Principles"/>
+<img src="assets/sec-principles.svg" width="100%" alt="06 Engineering Principles"/>
 
 | Principle | My Approach |
 |---|---|
 | 🔐 Security First | Keep secrets server-side and enforce authorization at API boundaries. |
 | 🏢 Tenant Isolation | Scope organization data at every query and test isolation boundaries. |
-| 🧱 Maintainable Architecture | Separate routers, services, repositories and schemas. |
-| 🚀 Reliable Delivery | Automated tests, CI workflows and containerized environments. |
+| 🧱 Maintainable Architecture | Separate routers, services, repositories, and schemas. |
+| 🚀 Reliable Delivery | Automated tests, CI workflows, and containerized environments. |
 | 🤖 Practical AI | Integrate AI into real workflows with clear limitations and safeguards. |
 | 📝 Transparency | Clearly distinguish implemented features from prototypes and roadmap items. |
 
-<img src="assets/sec-certs.svg" width="100%" alt="Certifications"/>
+<img src="assets/sec-certs.svg" width="100%" alt="07 Certifications"/>
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/15-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="15 verified credentials"/>
+<!-- Legacy count badge URL retained: https://img.shields.io/badge/15-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white -->
+<img src="https://img.shields.io/badge/16-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="16 verified credentials"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/IBM-7-0F62FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM 7"/>
 <img src="https://img.shields.io/badge/Google_Cloud-2-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud 2"/>
-<img src="https://img.shields.io/badge/Linux_Foundation-2-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation 2"/>
+<!-- Legacy issuer badge URL retained: https://img.shields.io/badge/Linux_Foundation-2-003366?style=flat-square&logo=linuxfoundation&logoColor=white -->
+<img src="https://img.shields.io/badge/Linux_Foundation-3-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation 3"/>
 <img src="https://img.shields.io/badge/Cisco-2-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco 2"/>
 <img src="https://img.shields.io/badge/Intel-1-0071C5?style=flat-square&logo=intel&logoColor=white" alt="Intel 1"/>
 <img src="https://img.shields.io/badge/Anthropic-1-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic 1"/>
@@ -268,8 +290,9 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/The_Linux_Foundation-Software_Engineering_%26_Security-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="The Linux Foundation"/></td></tr>
 <tr>
-<td colspan="6" align="center"><a href="https://www.credly.com/badges/eb7a6a48-32bf-49f3-9c5e-18c53df944f5"><img src="https://images.credly.com/size/340x340/images/f193424d-0f7b-4e05-99df-82c8da2feec1/blob" width="120" height="120" alt="LFD116"/></a><br/><sub><b>LFD116 · Embedded<br/>Software Engineering</b></sub><br/><a href="https://www.credly.com/badges/eb7a6a48-32bf-49f3-9c5e-18c53df944f5"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
-<td colspan="6" align="center"><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://images.credly.com/size/340x340/images/76c8bc91-42a6-4f06-9484-df961be2b0c8/blob" width="120" height="120" alt="LFD125"/></a><br/><sub><b>LFD125 · Security for<br/>Dev Managers</b></sub><br/><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
+<td colspan="4" align="center"><a href="https://www.credly.com/badges/eb7a6a48-32bf-49f3-9c5e-18c53df944f5"><img src="https://images.credly.com/size/340x340/images/f193424d-0f7b-4e05-99df-82c8da2feec1/blob" width="120" height="120" alt="LFD116"/></a><br/><sub><b>LFD116 · Embedded<br/>Software Engineering</b></sub><br/><a href="https://www.credly.com/badges/eb7a6a48-32bf-49f3-9c5e-18c53df944f5"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
+<td colspan="4" align="center"><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://images.credly.com/size/340x340/images/76c8bc91-42a6-4f06-9484-df961be2b0c8/blob" width="120" height="120" alt="LFD125"/></a><br/><sub><b>LFD125 · Security for<br/>Dev Managers</b></sub><br/><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
+<td colspan="4" align="center"><!-- TODO: add OpenAPI Fundamentals badge image and verify link --><img src="https://img.shields.io/badge/LFEL1011-OpenAPI_Fundamentals-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white" width="120" alt="OpenAPI Fundamentals"/><br/><sub><b>OpenAPI Fundamentals<br/>LFEL1011 · Oct 9, 2026</b></sub><br/><img src="https://img.shields.io/badge/Verify-TODO-94A3B8?style=flat-square" alt="Verify link pending"/></td>
 </tr>
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Cisco-Python_Institute_(OpenEDG)-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/></td></tr>
@@ -289,6 +312,7 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 </table>
 
 </div>
+
 <details>
 <summary><b>📜 Full certification list</b></summary>
 
@@ -298,11 +322,17 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 - IBM Generative AI Engineering Professional Certificate
 - IBM Generative AI Essentials for Software Developers V2
 - IBM AI Engineering Professional Certificate (V3)
+- IBM AI Developer Professional Certificate
 - AI Capstone Project with Deep Learning (IBM)
 - Z DevOps Testing Fundamentals (IBM)
 - Python for Data Science, AI & Development (IBM)
 - AI Fluency: Framework & Foundations (Anthropic)
 - Generative AI Leader Professional Certificate (Google Cloud)
+
+**Security, Agentic AI & DevOps**
+- Agentic AI with LangChain and LangGraph (Credly) <!-- TODO: add verify link -->
+- Microsoft Cybersecurity Architecture SC-100 <!-- TODO: add verify link -->
+- IBM Applied DevOps Engineering <!-- TODO: add verify link -->
 
 **DevOps, CI/CD & Infrastructure**
 - IBM DevOps and Software Engineering Professional Certificate (IBM / Coursera, 2026)
@@ -311,14 +341,18 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 - Kubernetes CKA Badge (Credly) · Kubernetes CKA: Services and Networking
 
 **Cloud Computing**
+- AWS Cloud Solutions Architect (AWS) <!-- TODO: add verify link -->
+- Microsoft Cloud Support Associate Professional Certificate <!-- TODO: add verify link -->
 - Essential Google Cloud Infrastructure: Foundation & Core Services (Google Cloud)
 - Preparing for Google Cloud Certification: Cloud Engineer (Google Cloud)
 - Intel Partner Technical Pro: Cloud DevOps Competency (Intel)
 
 **Software Engineering & Full-Stack Development**
 - IBM Full Stack Software Developer Professional Certificate
+- IBM Full-Stack JavaScript Developer Professional Certificate <!-- TODO: add verify link -->
 - IBM Front-End Developer Professional Certificate
 - IBM Back-End Development Professional Certificate
+- IBM Program Manager Professional Certificate (V2) <!-- TODO: add verify link -->
 - Full-Stack Web Developers and Back-End Developers (IBM)
 - Apply Software Engineering Principles to Drive Reliability (IBM)
 - Full Stack Software Developer Assessment (IBM)
@@ -326,7 +360,7 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 
 **Databases, APIs & Security**
 - Databases (Manara)
-- OpenAPI Fundamentals, LFEL1011 (Linux Foundation)
+- OpenAPI Fundamentals, LFEL1011 (Linux Foundation), completed Oct 9, 2026 <!-- TODO: add badge/verify link -->
 - for Software Development Managers, LFD125 (Linux Foundation)
 
 **Programming**
@@ -334,14 +368,14 @@ A multi-tenant project management SaaS inspired by Jira, Asana and Trello, built
 
 </details>
 
-<sub>Verify credentials through the linked Credly pages. These are professional certificates and course-completion credentials, not proctored vendor certification exams.</sub>
+<sub>Verify credentials through the linked Credly, Coursera, and Claude Academy pages. These are professional certificates and course-completion credentials, not proctored vendor certification exams.</sub>
 
-<img src="assets/sec-education.svg" width="100%" alt="Education"/>
+<img src="assets/sec-education.svg" width="100%" alt="08 Education"/>
 
-🎓 **Bachelor of Science (B.Sc.) in Computing** — Future University, Khartoum, Sudan · 2021 – 2025
-🌐 Languages: Arabic, English
+🎓 **Bachelor of Science (B.Sc.) in Computing** — Future University, Khartoum, Sudan · 2021–2025
+🌐 Languages: Arabic · English
 
-<img src="assets/sec-analytics.svg" width="100%" alt="GitHub Analytics"/>
+<img src="assets/sec-analytics.svg" width="100%" alt="09 GitHub Analytics"/>
 
 <div align="center">
 
