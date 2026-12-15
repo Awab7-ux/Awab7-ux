@@ -253,11 +253,11 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 <div align="center">
 
 <!-- Legacy count badge URL retained: https://img.shields.io/badge/15-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white -->
-<img src="https://img.shields.io/badge/16-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="16 verified credentials"/>
+<img src="https://img.shields.io/badge/17-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="17 verified credentials"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/IBM-7-0F62FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM 7"/>
+<img src="https://img.shields.io/badge/IBM-8-0F62FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM 8"/>
 <img src="https://img.shields.io/badge/Google_Cloud-2-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud 2"/>
 <!-- Legacy issuer badge URL retained: https://img.shields.io/badge/Linux_Foundation-2-003366?style=flat-square&logo=linuxfoundation&logoColor=white -->
 <img src="https://img.shields.io/badge/Linux_Foundation-3-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation 3"/>
@@ -269,7 +269,7 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 
 <table width="100%">
 
-<tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/IBM-7_Professional_Certificates_%C2%B7_via_Coursera-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM"/></td></tr>
+<tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/IBM-8_Professional_Certificates_%C2%B7_via_Coursera-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM"/></td></tr>
 <tr>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/1b787526-1c64-41a5-9687-d5ea45afe68c"><img src="https://images.credly.com/size/340x340/images/a1aad5af-5f28-44be-a736-e0a8988885b1/Generative_AI_Engineering.png" width="120" height="120" alt="IBM Generative AI Engineering"/></a><br/><sub><b>Generative AI<br/>Engineering</b></sub><br/><a href="https://www.credly.com/badges/1b787526-1c64-41a5-9687-d5ea45afe68c"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/291f1572-1fb6-437f-8d8e-33309a080d9d"><img src="https://images.credly.com/size/340x340/images/fa4ad241-cbb4-4330-9327-32b9696919fe/Coursera_20AI_20Engineering_20Professional_20Certificate.png" width="120" height="120" alt="IBM AI Engineering"/></a><br/><sub><b>AI Engineering<br/>(V3)</b></sub><br/><a href="https://www.credly.com/badges/291f1572-1fb6-437f-8d8e-33309a080d9d"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
@@ -277,9 +277,10 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/db59f61d-ce17-44b6-aac2-22ac3f78406a"><img src="https://images.credly.com/size/340x340/images/d9fe3b97-3f2f-4b1d-a295-16c92ae855bc/image.png" width="120" height="120" alt="IBM DevOps and Software Engineering"/></a><br/><sub><b>DevOps &amp;<br/>Software Eng.</b></sub><br/><a href="https://www.credly.com/badges/db59f61d-ce17-44b6-aac2-22ac3f78406a"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 </tr>
 <tr>
-<td colspan="4" align="center"><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://images.credly.com/size/340x340/images/5aa05f53-1a60-4913-bf7e-e356f34bdb7e/image.png" width="120" height="120" alt="IBM Back-End Development"/></a><br/><sub><b>Back-End<br/>Development</b></sub><br/><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
-<td colspan="4" align="center"><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://images.credly.com/size/340x340/images/e646f624-ca3d-4917-9e90-16a051497bdb/image.png" width="120" height="120" alt="IBM Front-End Developer"/></a><br/><sub><b>Front-End<br/>Developer</b></sub><br/><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
-<td colspan="4" align="center"><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://images.credly.com/size/340x340/images/04d68dfe-1cdb-4083-8216-969f078f816a/image.png" width="120" height="120" alt="CI/CD"/></a><br/><sub><b>CI/CD<br/>Int. &amp; Delivery</b></sub><br/><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://images.credly.com/size/340x340/images/5aa05f53-1a60-4913-bf7e-e356f34bdb7e/image.png" width="120" height="120" alt="IBM Back-End Development"/></a><br/><sub><b>Back-End<br/>Development</b></sub><br/><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://images.credly.com/size/340x340/images/e646f624-ca3d-4917-9e90-16a051497bdb/image.png" width="120" height="120" alt="IBM Front-End Developer"/></a><br/><sub><b>Front-End<br/>Developer</b></sub><br/><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://images.credly.com/size/340x340/images/04d68dfe-1cdb-4083-8216-969f078f816a/image.png" width="120" height="120" alt="CI/CD"/></a><br/><sub><b>CI/CD<br/>Int. &amp; Delivery</b></sub><br/><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/cbb87023-0281-44fd-8d0f-198e0ae5dafc/public_url"><img src="https://images.credly.com/size/340x340/images/ddb1358a-4461-4a9d-a597-c466f13cbf4a/Coursera_20IBM_20Program_20Manager_20Prof_20Cert_20V2.png" width="120" height="120" alt="IBM Program Manager"/></a><br/><sub><b>Program Manager<br/>(V2)</b></sub><br/><a href="https://www.credly.com/badges/cbb87023-0281-44fd-8d0f-198e0ae5dafc/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 </tr>
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Google_Cloud-2_Coursera_Credentials-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/></td></tr>
@@ -352,7 +353,6 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 - IBM Full-Stack JavaScript Developer Professional Certificate <!-- TODO: add verify link -->
 - IBM Front-End Developer Professional Certificate
 - IBM Back-End Development Professional Certificate
-- IBM Program Manager Professional Certificate (V2) <!-- TODO: add verify link -->
 - Full-Stack Web Developers and Back-End Developers (IBM)
 - Apply Software Engineering Principles to Drive Reliability (IBM)
 - Full Stack Software Developer Assessment (IBM)
