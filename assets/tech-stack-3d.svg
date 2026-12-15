@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Isometric technology stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#020617"/>
+      <stop offset="1" stop-color="#0A192F"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#86EFAC"/>
+      <stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#020617" flood-opacity=".85"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <path d="M0 340L600 86l600 254-600 70z" fill="#38BDF8" opacity=".035"/>
+
+  <g filter="url(#shadow)" font-family="'Segoe UI', Arial, sans-serif">
+    <g transform="translate(600 190)">
+      <polygon points="0,-68 142,-8 0,52 -142,-8" fill="url(#cyan)" stroke="#67E8F9"/>
+      <polygon points="-142,-8 0,52 0,178 -142,118" fill="#075985" stroke="#38BDF8"/>
+      <polygon points="0,52 142,-8 142,118 0,178" fill="#0369A1" stroke="#38BDF8"/>
+      <text x="0" y="24" fill="#F0F9FF" font-size="24" font-weight="800" text-anchor="middle">BACKEND</text>
+      <text x="0" y="96" fill="#E0F2FE" font-size="16" font-weight="600" text-anchor="middle">Flask · FastAPI</text>
+      <text x="0" y="123" fill="#E0F2FE" font-size="16" font-weight="600" text-anchor="middle">REST · JWT · RBAC</text>
+    </g>
+    <g transform="translate(420 254)">
+      <polygon points="0,-54 112,-6 0,42 -112,-6" fill="url(#indigo)" stroke="#C4B5FD"/>
+      <polygon points="-112,-6 0,42 0,140 -112,92" fill="#3730A3" stroke="#818CF8"/>
+      <polygon points="0,42 112,-6 112,92 0,140" fill="#312E81" stroke="#818CF8"/>
+      <text x="0" y="22" fill="#F5F3FF" font-size="21" font-weight="800" text-anchor="middle">DATA</text>
+      <text x="0" y="80" fill="#E0E7FF" font-size="14" font-weight="600" text-anchor="middle">PostgreSQL · Redis</text>
+      <text x="0" y="104" fill="#E0E7FF" font-size="14" font-weight="600" text-anchor="middle">pgvector</text>
+    </g>
+    <g transform="translate(780 254)">
+      <polygon points="0,-54 112,-6 0,42 -112,-6" fill="url(#green)" stroke="#86EFAC"/>
+      <polygon points="-112,-6 0,42 0,140 -112,92" fill="#166534" stroke="#22C55E"/>
+      <polygon points="0,42 112,-6 112,92 0,140" fill="#14532D" stroke="#22C55E"/>
+      <text x="0" y="22" fill="#F0FDF4" font-size="21" font-weight="800" text-anchor="middle">DEVOPS</text>
+      <text x="0" y="80" fill="#DCFCE7" font-size="14" font-weight="600" text-anchor="middle">Docker · K8s</text>
+      <text x="0" y="104" fill="#DCFCE7" font-size="14" font-weight="600" text-anchor="middle">CI/CD · Nginx</text>
+    </g>
+    <g transform="translate(600 92)">
+      <polygon points="0,-48 102,-5 0,38 -102,-5" fill="url(#indigo)" stroke="#C4B5FD"/>
+      <polygon points="-102,-5 0,38 0,119 -102,76" fill="#3730A3" stroke="#818CF8"/>
+      <polygon points="0,38 102,-5 102,76 0,119" fill="#312E81" stroke="#818CF8"/>
+      <text x="0" y="18" fill="#F5F3FF" font-size="20" font-weight="800" text-anchor="middle">FRONTEND</text>
+      <text x="0" y="72" fill="#E0E7FF" font-size="14" font-weight="600" text-anchor="middle">React · TypeScript</text>
+      <text x="0" y="96" fill="#E0E7FF" font-size="14" font-weight="600" text-anchor="middle">React Native</text>
+    </g>
+    <g transform="translate(600 18)">
+      <polygon points="0,-42 90,-4 0,34 -90,-4" fill="url(#cyan)" stroke="#67E8F9"/>
+      <polygon points="-90,-4 0,34 0,96 -90,58" fill="#075985" stroke="#38BDF8"/>
+      <polygon points="0,34 90,-4 90,58 0,96" fill="#0369A1" stroke="#38BDF8"/>
+      <text x="0" y="15" fill="#F0F9FF" font-size="18" font-weight="800" text-anchor="middle">AI &amp; LLM</text>
+      <text x="0" y="70" fill="#E0F2FE" font-size="13" font-weight="600" text-anchor="middle">OpenAI · Groq · Whisper</text>
+    </g>
+  </g>
+</svg>
