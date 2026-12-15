@@ -253,15 +253,16 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 <div align="center">
 
 <!-- Legacy count badge URL retained: https://img.shields.io/badge/15-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white -->
-<img src="https://img.shields.io/badge/17-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="17 verified credentials"/>
+<img src="https://img.shields.io/badge/27-Verified_Credentials-22C55E?style=for-the-badge&logo=credly&logoColor=white" alt="27 verified credentials"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/IBM-8-0F62FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM 8"/>
+<img src="https://img.shields.io/badge/IBM-16-0F62FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM 16"/>
 <img src="https://img.shields.io/badge/Google_Cloud-2-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud 2"/>
 <!-- Legacy issuer badge URL retained: https://img.shields.io/badge/Linux_Foundation-2-003366?style=flat-square&logo=linuxfoundation&logoColor=white -->
-<img src="https://img.shields.io/badge/Linux_Foundation-3-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation 3"/>
+<img src="https://img.shields.io/badge/Linux_Foundation-4-003366?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation 4"/>
 <img src="https://img.shields.io/badge/Cisco-2-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco 2"/>
+<img src="https://img.shields.io/badge/Microsoft-1-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft 1"/>
 <img src="https://img.shields.io/badge/Intel-1-0071C5?style=flat-square&logo=intel&logoColor=white" alt="Intel 1"/>
 <img src="https://img.shields.io/badge/Anthropic-1-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic 1"/>
 
@@ -269,7 +270,7 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 
 <table width="100%">
 
-<tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/IBM-8_Professional_Certificates_%C2%B7_via_Coursera-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM"/></td></tr>
+<tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/IBM-16_Professional_Certificates_%C2%B7_via_Coursera-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM"/></td></tr>
 <tr>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/1b787526-1c64-41a5-9687-d5ea45afe68c"><img src="https://images.credly.com/size/340x340/images/a1aad5af-5f28-44be-a736-e0a8988885b1/Generative_AI_Engineering.png" width="120" height="120" alt="IBM Generative AI Engineering"/></a><br/><sub><b>Generative AI<br/>Engineering</b></sub><br/><a href="https://www.credly.com/badges/1b787526-1c64-41a5-9687-d5ea45afe68c"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/291f1572-1fb6-437f-8d8e-33309a080d9d"><img src="https://images.credly.com/size/340x340/images/fa4ad241-cbb4-4330-9327-32b9696919fe/Coursera_20AI_20Engineering_20Professional_20Certificate.png" width="120" height="120" alt="IBM AI Engineering"/></a><br/><sub><b>AI Engineering<br/>(V3)</b></sub><br/><a href="https://www.credly.com/badges/291f1572-1fb6-437f-8d8e-33309a080d9d"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
@@ -279,8 +280,20 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 <tr>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://images.credly.com/size/340x340/images/5aa05f53-1a60-4913-bf7e-e356f34bdb7e/image.png" width="120" height="120" alt="IBM Back-End Development"/></a><br/><sub><b>Back-End<br/>Development</b></sub><br/><a href="https://www.credly.com/badges/256a2c5f-fd42-4e66-a296-1cc817074482"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://images.credly.com/size/340x340/images/e646f624-ca3d-4917-9e90-16a051497bdb/image.png" width="120" height="120" alt="IBM Front-End Developer"/></a><br/><sub><b>Front-End<br/>Developer</b></sub><br/><a href="https://www.credly.com/badges/22be3e92-1d34-4ae4-8bbc-8df1cfba22f1"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
-<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://images.credly.com/size/340x340/images/04d68dfe-1cdb-4083-8216-969f078f816a/image.png" width="120" height="120" alt="CI/CD"/></a><br/><sub><b>CI/CD<br/>Int. &amp; Delivery</b></sub><br/><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 <td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/cbb87023-0281-44fd-8d0f-198e0ae5dafc/public_url"><img src="assets/ibm-program-manager.png" width="120" height="120" alt="IBM Program Manager"/></a><br/><sub><b>Program Manager<br/>(V2)</b></sub><br/><a href="https://www.credly.com/badges/cbb87023-0281-44fd-8d0f-198e0ae5dafc/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/45f3bf10-21f6-4fcd-bcf0-f9a379f8c4af/public_url"><img src="https://images.credly.com/size/340x340/images/70675aed-31be-4c30-add7-b99905a34005/image.png" width="120" height="120" alt="IBM AI Developer Professional Certificate"/></a><br/><sub><b>IBM AI Developer<br/>Professional Certificate</b></sub><br/><a href="https://www.credly.com/badges/45f3bf10-21f6-4fcd-bcf0-f9a379f8c4af/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+</tr>
+<tr>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/4f4cfd58-a8bc-4209-917a-f1537db3faf2/public_url"><img src="https://images.credly.com/size/340x340/images/ff8f2956-43b1-47d1-abba-1db32724b24b/image.png" width="120" height="120" alt="IBM Full-Stack JavaScript Developer Professional Certificate"/></a><br/><sub><b>IBM Full-Stack JavaScript<br/>Developer Professional Certificate</b></sub><br/><a href="https://www.credly.com/badges/4f4cfd58-a8bc-4209-917a-f1537db3faf2/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://images.credly.com/size/340x340/images/04d68dfe-1cdb-4083-8216-969f078f816a/image.png" width="120" height="120" alt="CI/CD"/></a><br/><sub><b>CI/CD<br/>Int. &amp; Delivery</b></sub><br/><a href="https://www.credly.com/badges/50ee3989-fa66-4d57-a522-22a7f1e35f52"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/3f743bde-bb94-4aeb-88f1-e2fe1cf7c0af/public_url"><img src="https://images.credly.com/size/340x340/images/8cbb40df-9f7c-46ee-8ff6-3fbefdd7681f/Agentic_20AI_20with_20LangChain_20and_20LangGraph.png" width="120" height="120" alt="Agentic AI with LangChain and LangGraph"/></a><br/><sub><b>Agentic AI with<br/>LangChain &amp; LangGraph</b></sub><br/><a href="https://www.credly.com/badges/3f743bde-bb94-4aeb-88f1-e2fe1cf7c0af/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/8d3490a9-fdb7-43e3-b151-5dc5cdff2d1b/public_url"><img src="https://images.credly.com/size/340x340/images/b352af34-6bd5-48eb-a8d9-e84f11faa53e/image.png" width="120" height="120" alt="Deep Learning and Reinforcement Learning"/></a><br/><sub><b>Deep Learning &amp;<br/>Reinforcement Learning</b></sub><br/><a href="https://www.credly.com/badges/8d3490a9-fdb7-43e3-b151-5dc5cdff2d1b/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+</tr>
+<tr>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/85a46ab4-7e11-4cbc-8c86-6c44568fd777/public_url"><img src="https://images.credly.com/size/340x340/images/34bc57a9-659c-4500-ac30-48d50b942478/image.png" width="120" height="120" alt="Exploratory Data Analysis for Machine Learning"/></a><br/><sub><b>Exploratory Data Analysis<br/>for Machine Learning</b></sub><br/><a href="https://www.credly.com/badges/85a46ab4-7e11-4cbc-8c86-6c44568fd777/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/6c14f3a5-d5c3-4e64-8f34-48582336a28e/public_url"><img src="https://images.credly.com/size/340x340/images/9a0c6353-2f3f-4667-8f0b-2c81f8de260c/GenAI_SoftDev.png" width="120" height="120" alt="Generative AI Essentials for Software Developers V2"/></a><br/><sub><b>Generative AI Essentials<br/>for Software Developers V2</b></sub><br/><a href="https://www.credly.com/badges/6c14f3a5-d5c3-4e64-8f34-48582336a28e/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/20ec04d8-cf73-4de9-b5fc-6564d4a2b1be/public_url"><img src="https://images.credly.com/size/340x340/images/991fd896-341b-4da6-9e09-4e099ce88abe/image.png" width="120" height="120" alt="Machine Learning Capstone"/></a><br/><sub><b>Machine Learning<br/>Capstone</b></sub><br/><a href="https://www.credly.com/badges/20ec04d8-cf73-4de9-b5fc-6564d4a2b1be/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
+<td colspan="3" align="center" width="25%"><a href="https://www.credly.com/badges/2b0aaf4c-a381-4dc6-8114-7df2e8175448/public_url"><img src="https://images.credly.com/size/340x340/images/5ce4d440-596a-4598-a106-358e64c05e5e/image.png" width="120" height="120" alt="Supervised Machine Learning: Regression"/></a><br/><sub><b>Supervised Machine Learning:<br/>Regression</b></sub><br/><a href="https://www.credly.com/badges/2b0aaf4c-a381-4dc6-8114-7df2e8175448/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0F62FE?style=flat-square" alt="Verify"/></a></td>
 </tr>
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Google_Cloud-2_Coursera_Credentials-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/></td></tr>
@@ -295,11 +308,19 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 <td colspan="4" align="center"><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://images.credly.com/size/340x340/images/76c8bc91-42a6-4f06-9484-df961be2b0c8/blob" width="120" height="120" alt="LFD125"/></a><br/><sub><b>LFD125 · Security for<br/>Dev Managers</b></sub><br/><a href="https://www.credly.com/badges/eb2fa784-1f56-4f3e-8acf-a08df55be1b0"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
 <td colspan="4" align="center"><!-- TODO: add OpenAPI Fundamentals badge image and verify link --><img src="https://img.shields.io/badge/LFEL1011-OpenAPI_Fundamentals-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white" width="120" alt="OpenAPI Fundamentals"/><br/><sub><b>OpenAPI Fundamentals<br/>LFEL1011 · Oct 9, 2026</b></sub><br/><img src="https://img.shields.io/badge/Verify-TODO-94A3B8?style=flat-square" alt="Verify link pending"/></td>
 </tr>
+<tr>
+<td colspan="12" align="center"><a href="https://www.credly.com/badges/a34f67db-dda5-4c2b-91ce-6b35e0abae4f/public_url"><img src="https://images.credly.com/size/340x340/images/9aa28ca9-8a64-4a24-9293-2da59c901476/blob" width="120" height="120" alt="Certified Kubernetes Administrator (CKA)"/></a><br/><sub><b>Certified Kubernetes<br/>Administrator (CKA)</b></sub><br/><a href="https://www.credly.com/badges/a34f67db-dda5-4c2b-91ce-6b35e0abae4f/public_url"><img src="https://img.shields.io/badge/Verify-Credly-003366?style=flat-square" alt="Verify"/></a></td>
+</tr>
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Cisco-Python_Institute_(OpenEDG)-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/></td></tr>
 <tr>
 <td colspan="6" align="center"><a href="https://www.credly.com/badges/1bdbdd77-c221-4137-9503-2320b55d7d9b"><img src="https://images.credly.com/size/340x340/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png" width="120" height="120" alt="Python Essentials 1"/></a><br/><sub><b>Python<br/>Essentials 1</b></sub><br/><a href="https://www.credly.com/badges/1bdbdd77-c221-4137-9503-2320b55d7d9b"><img src="https://img.shields.io/badge/Verify-Credly-049FD9?style=flat-square" alt="Verify"/></a></td>
 <td colspan="6" align="center"><a href="https://www.credly.com/badges/34551515-18f2-4d15-8a70-9d5431b2697c"><img src="https://images.credly.com/size/340x340/images/3f802526-7274-4230-91ab-f6d1a35340e6/image.png" width="120" height="120" alt="Python Essentials 2"/></a><br/><sub><b>Python<br/>Essentials 2</b></sub><br/><a href="https://www.credly.com/badges/34551515-18f2-4d15-8a70-9d5431b2697c"><img src="https://img.shields.io/badge/Verify-Credly-049FD9?style=flat-square" alt="Verify"/></a></td>
+</tr>
+
+<tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Microsoft-Cloud_Support-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft"/></td></tr>
+<tr>
+<td colspan="12" align="center"><a href="https://www.credly.com/badges/8a8861d3-5a54-456b-b19a-4350953f73e9/public_url"><img src="https://images.credly.com/size/340x340/images/0bfe16e7-418c-4b3a-a54c-3ea86fed8666/blob" width="120" height="120" alt="Microsoft Cloud Support Associate Professional Certificate"/></a><br/><sub><b>Microsoft Cloud Support Associate<br/>Professional Certificate</b></sub><br/><a href="https://www.credly.com/badges/8a8861d3-5a54-456b-b19a-4350953f73e9/public_url"><img src="https://img.shields.io/badge/Verify-Credly-0078D4?style=flat-square" alt="Verify"/></a></td>
 </tr>
 
 <tr><td colspan="12" align="center"><img src="https://img.shields.io/badge/Intel-Cloud_DevOps-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel"/> <img src="https://img.shields.io/badge/Anthropic-AI_Fluency-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic"/></td></tr>
@@ -324,6 +345,10 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 - IBM Generative AI Essentials for Software Developers V2
 - IBM AI Engineering Professional Certificate (V3)
 - IBM AI Developer Professional Certificate
+- Deep Learning and Reinforcement Learning (IBM)
+- Exploratory Data Analysis for Machine Learning (IBM)
+- Machine Learning Capstone (IBM)
+- Supervised Machine Learning: Regression (IBM)
 - AI Capstone Project with Deep Learning (IBM)
 - Z DevOps Testing Fundamentals (IBM)
 - Python for Data Science, AI & Development (IBM)
@@ -331,7 +356,7 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 - Generative AI Leader Professional Certificate (Google Cloud)
 
 **Security, Agentic AI & DevOps**
-- Agentic AI with LangChain and LangGraph (Credly) <!-- TODO: add verify link -->
+- Agentic AI with LangChain and LangGraph (Credly)
 - Microsoft Cybersecurity Architecture SC-100 <!-- TODO: add verify link -->
 - IBM Applied DevOps Engineering <!-- TODO: add verify link -->
 
@@ -343,14 +368,14 @@ A multi-tenant project-management SaaS inspired by Jira, Asana, and Trello, desi
 
 **Cloud Computing**
 - AWS Cloud Solutions Architect (AWS) <!-- TODO: add verify link -->
-- Microsoft Cloud Support Associate Professional Certificate <!-- TODO: add verify link -->
+- Microsoft Cloud Support Associate Professional Certificate
 - Essential Google Cloud Infrastructure: Foundation & Core Services (Google Cloud)
 - Preparing for Google Cloud Certification: Cloud Engineer (Google Cloud)
 - Intel Partner Technical Pro: Cloud DevOps Competency (Intel)
 
 **Software Engineering & Full-Stack Development**
 - IBM Full Stack Software Developer Professional Certificate
-- IBM Full-Stack JavaScript Developer Professional Certificate <!-- TODO: add verify link -->
+- IBM Full-Stack JavaScript Developer Professional Certificate
 - IBM Front-End Developer Professional Certificate
 - IBM Back-End Development Professional Certificate
 - Full-Stack Web Developers and Back-End Developers (IBM)
